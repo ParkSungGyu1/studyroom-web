@@ -1,0 +1,5 @@
+research/brief.md -> 고객이 보낸 의뢰서
+
+research/screens -> 이미지들
+
+docs -> 기획문서들
